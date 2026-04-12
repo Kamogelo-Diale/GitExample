@@ -38,7 +38,7 @@ class Login {
         return true;
     }
     
-    public String{
+    public String registerUser(){
         
     }
 }
